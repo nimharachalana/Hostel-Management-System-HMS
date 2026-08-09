@@ -20,8 +20,3 @@ Follow these instructions to set up the project locally on your machine.
 ```bash
 git clone [https://github.com/nimharachalana/Hostel-Management-System-HMS.git](https://github.com/nimharachalana/Hostel-Management-System-HMS.git)
 cd hostel-management-system
-
-### 2. Backend Setup
-```bash
-cd server
-npm install
